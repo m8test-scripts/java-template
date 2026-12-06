@@ -7,7 +7,7 @@ class primary {
     public static void run() {
         ToolB tool = new ToolB();
         tool.methodB($logger);
-        $composeView.create(slot -> {
+        $composeView.setActivityUi(slot -> {
             var state = slot.remember(() -> slot.mutableStateOf(0));
             slot.Column(column -> {
                 column.setModifier(modifier -> modifier.fillMaxSize(1.0f));
